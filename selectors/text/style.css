@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+p{
+    margin-top: 200px;
+    color: blue;
+    text-align: justify;
+    text-transform: capitalize;
+    text-decoration: underline 1px solid red;
+    word-spacing: 20px;
+    letter-spacing: 20px;
+    line-height: 10px;
+    text-shadow: 1px 1px 1px black;
+    font-size: 40px;
+    font-weight: 100px;
+    font-family: 'Courier New', Courier, monospace;
+}
