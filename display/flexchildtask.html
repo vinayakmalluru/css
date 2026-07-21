@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .main{
+            height: 8vh;
+            width: 20vw;
+            border: 2px solid;
+            background-color: blueviolet;
+            display: flex;
+            gap: 10px;
+            
+        }
+        .o{
+            height: 35px;
+            width: 45px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+            
+        }
+        .t{
+            height: 35px;
+            width: 35px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+        }
+        .r{
+            height: 35px;
+            width: 50px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+        }
+        .body{
+            height: 20vh;
+            width: 20vw;
+            border: 2px solid;
+            background-color: blueviolet;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .a{
+            height: 35px;
+            width: 45px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+            
+        }
+        .b{
+            height: 35px;
+            width: 35px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+            flex-shrink: 2;
+        }
+        .c{
+            height: 35px;
+            width: 50px;
+            background-color: gold;
+            border: 2px solid;
+            align-self: center;
+        }
+        .three{
+height: 20vh;
+            width: 20vw;
+            border: 2px solid;
+            background-color: blueviolet;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 30px;
+        }
+        p{
+            color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <p>gap:10px</p>
+   <div class="main">
+
+    <div class="o"></div>
+    <div class="t"></div>
+    <div class="r"></div>
+   </div>
+   <p>gap:30px</p>
+   <div class="body">
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+   </div>
+   <p>gap:30px 10px</p>
+   <div class="three">
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+   </div>
+</body>
+</html>
