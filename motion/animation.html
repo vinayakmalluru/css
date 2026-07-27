@@ -31,15 +31,35 @@
             width: 100px;
             background-color: purple;
             animation-name: batman;
-            animation-duration: 4s;
+            animation-duration: 3s;
+            animation-iteration-count:infinite;
+            animation-direction:alternate;
+            
+
          }
-         @keyframes batman {
+         /* @keyframes batman {
             from{
-                transform: translate(0px,0px);
+                transform: translate(0px,0px) rotate(0deg);
             }
             to{
-                transform: translate(500px,300px);
+                transform: translate(500px,300px) rotate(360deg);
             }
+         } */
+
+          @keyframes batman {
+            0%{
+                transform: translate(0px,0px) rotate(0deg);
+            }
+            25%{
+                transform: translate(500px,0px) rotate(360deg);
+            }
+            50%{
+                transform: translate(500px,0px) rotate(0deg);
+            }
+            75%{
+                transform: translate(0px,300px) rotate(360deg);
+            }
+
          }
     </style>
 </head>

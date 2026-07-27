@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            /* background-color: black; */
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 500px;
+            width: 800px;
+            /* border: 1px solid; */
+            display: flex;
+            flex-direction: row;
+        }
+        .container1 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            border-bottom: 2px dotted;
+        }
+        .container2 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            border-top: 2px dotted;
+        }
+        .container3 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            border-bottom: 2px dotted;
+        }
+        .container4 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            border-top: 2px dotted;
+        }
+        .container5 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            border-bottom: 2px dotted;
+        }
+        .container6 {
+            height: 500px;
+            width: 150px;
+            border-left: 2px dotted;
+            /* border-bottom: 2px dotted; */
+        }
+
+        .child {
+            height: 50px;
+            width: 50px;
+            background-color: purple;
+            animation-name: batman;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes batman {
+            0%{
+                transform: translate(25px,0px);
+            }
+            10%{
+                transform: translate(25px,470px);
+            }
+            20%{
+                transform: translate(150px,470px);
+            }
+            30%{
+                transform: translate(150px,-20px);
+            }
+            40%{
+                transform: translate(280px,-20px);
+            }
+            50%{
+                transform: translate(280px,470px);
+            }
+            60%{
+                transform: translate(400px,470px);
+            }
+            70%{
+                transform: translate(400px,-20px);
+            }
+            80%{
+                transform: translate(540px,-20px);
+            }
+            90%{
+                transform: translate(540px,470px);
+            }
+            95%{
+                transform: translate(660px,470px);
+            }
+            100%{
+                transform: translate(660px,-20px);
+            }
+         }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="child"></div>
+        <div class="container1"></div>
+        <div class="container2"></div>
+        <div class="container3"></div>
+        <div class="container4"></div>
+        <div class="container5"></div>
+        <div class="container6"></div>
+        
+    </div>
+
+
+</body>
+
+</html>
