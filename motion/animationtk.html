@@ -21,43 +21,50 @@
             justify-content: center;
             align-items: center;
         }
-        .box{
+
+        .box {
             height: 500px;
             width: 800px;
             /* border: 1px solid; */
             display: flex;
             flex-direction: row;
         }
+
         .container1 {
             height: 500px;
             width: 150px;
             border-left: 2px dotted;
             border-bottom: 2px dotted;
         }
+
         .container2 {
             height: 500px;
             width: 150px;
             border-left: 2px dotted;
             border-top: 2px dotted;
         }
+
         .container3 {
             height: 500px;
             width: 150px;
             border-left: 2px dotted;
             border-bottom: 2px dotted;
         }
+
         .container4 {
             height: 500px;
             width: 150px;
             border-left: 2px dotted;
             border-top: 2px dotted;
         }
+
         .container5 {
             height: 500px;
             width: 150px;
             border-left: 2px dotted;
             border-bottom: 2px dotted;
         }
+
         .container6 {
             height: 500px;
             width: 150px;
@@ -72,11 +79,13 @@
             animation-name: batman;
             animation-duration: 10s;
             animation-iteration-count: infinite;
-            animation-direction: alternate;
+            animation-direction:normal;
+        /* animation-timing-function: ease-out; */
         }
 
         @keyframes batman {
-            0%{
+
+            /* 0%{
                 transform: translate(25px,0px);
             }
             10%{
@@ -111,8 +120,170 @@
             }
             100%{
                 transform: translate(660px,-20px);
+            } */
+            0% {
+                transform: translate(25px, 0px);
             }
-         }
+
+            2% {
+                transform: translate(150px, 50px);
+            }
+
+            4% {
+                transform: translate(25px, 100px);
+            }
+
+            6% {
+                transform: translate(150px, 150px);
+            }
+
+            8% {
+                transform: translate(25px, 200px);
+            }
+
+            10% {
+                transform: translate(150px, 250px);
+            }
+
+            12% {
+                transform: translate(25px, 300px);
+            }
+
+            14% {
+                transform: translate(150px, 350px);
+            }
+
+            16% {
+                transform: translate(25px, 400px);
+            }
+
+            18% {
+                transform: translate(150px, 470px);
+            }
+
+            20% {
+                transform: translate(280px, 400px);
+            }
+
+            22% {
+                transform: translate(150px, 350px);
+            }
+
+            24% {
+                transform: translate(280px, 300px);
+            }
+
+            26% {
+                transform: translate(150px, 250px);
+            }
+
+            28% {
+                transform: translate(280px, 200px);
+            }
+
+            30% {
+                transform: translate(150px, 150px);
+            }
+            32% {
+                transform: translate(280px, 100px);
+            }
+
+            34% {
+                transform: translate(150px, 75px);
+            }
+             36% {
+                transform: translate(280px, 50px);
+            }
+             38% {
+                transform: translate(150px, 0px);
+            }
+             40% {
+                transform: translate(280px, 0px);
+            }
+             42%{
+                transform: translate(400px, 50px);
+            }
+            44%{
+                transform: translate(280px, 100px);
+            }
+             46%{
+                transform: translate(400px, 150px);
+            }
+            48%{
+                transform: translate(280px, 200px);
+            }
+             50%{
+                transform: translate(400px, 250px);
+            }
+            52%{
+                transform: translate(280px, 300px);
+            }
+             54%{
+                transform: translate(400px, 350px);
+            }
+            56%{
+                transform: translate(280px, 400px);
+            }
+             58%{
+                transform: translate(400px, 470px);
+            }
+            60%{
+                transform: translate(530px, 400px);
+            }
+             62%{
+                transform: translate(400px, 350px);
+            }
+             64%{
+                transform: translate(530px, 300px);
+            }
+             66%{
+                transform: translate(400px, 250px);
+            }
+            68%{
+                transform: translate(530px, 200px);
+            }
+             70%{
+                transform: translate(400px, 150px);
+            }
+            72%{
+                transform: translate(530px, 100px);
+            }
+             74%{
+                transform: translate(400px, 50px);
+            } 
+            76%{
+                transform: translate(530px, 0px);
+            }
+             78%{
+                transform: translate(650px, 50px);
+            }
+            80%{
+                transform: translate(530px, 100px);
+            }
+            82%{
+                transform: translate(650px, 150px);
+            }
+            84%{
+                transform: translate(530px, 200px);
+            }
+            86%{
+                transform: translate(650px, 250px);
+            }
+            88%{
+                transform: translate(530px, 300px);
+            }
+            90%{
+                transform: translate(650px, 350px);
+            }
+            92%{
+                transform: translate(530px, 400px);
+            }
+            94%{
+                transform: translate(650px, 470px);
+            }
+
+
+        }
     </style>
 </head>
 
@@ -125,7 +296,7 @@
         <div class="container4"></div>
         <div class="container5"></div>
         <div class="container6"></div>
-        
+
     </div>
 
 
